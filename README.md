@@ -6,9 +6,8 @@ This repository contains two complete, runnable notebooks for the MLNN individua
 
 | Notebook | Open in Colab |
 |---|---|
-| `seshu_parvathaneni_25042114_chatgpt_code.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/MLNN-metabolic-syndrome-classification/blob/main/seshu_parvathaneni_25042114_chatgpt_code.ipynb) |
-| `seshu_parvathaneni_25042114_claude_code.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/MLNN-metabolic-syndrome-classification/blob/main/seshu_parvathaneni_25042114_claude_code.ipynb) |
-
+| `seshu_parvathaneni_25042114_chatgpt_code.ipynb` | 
+| `seshu_parvathaneni_25042114_claude_code.ipynb` | 
 ## Repository contents
 
 | Path | Description |
